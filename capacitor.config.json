@@ -1,0 +1,11 @@
+{
+  "appId": "id.aturgaji.app",
+  "appName": "AturGaji.id",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}
